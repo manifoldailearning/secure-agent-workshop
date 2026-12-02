@@ -1,0 +1,5 @@
+google-genai
+langchain
+langchain-google-genai
+langgraph
+pytest
